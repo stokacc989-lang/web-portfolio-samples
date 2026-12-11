@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Task Board — React + Node sample</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 720px; padding: 0 1rem; }
+    .add, .filters { display: flex; gap: .5rem; margin: .75rem 0; }
+    input, select, button { font: inherit; padding: .45rem .6rem; }
+    .tasks { list-style: none; padding: 0; }
+    .task { display: flex; gap: .5rem; align-items: center; border: 1px solid #ddd; border-radius: 8px; padding: .5rem .75rem; margin: .4rem 0; }
+    .task.done .title { text-decoration: line-through; color: #666; }
+    .badge { font-size: .8rem; background: #eef; border-radius: 999px; padding: .1rem .5rem; }
+    .error { color: #b00020; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

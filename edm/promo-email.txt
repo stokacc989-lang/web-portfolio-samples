@@ -1,0 +1,19 @@
+SHOPNAME — DECEMBER SALE
+
+Up to 40% off bestsellers
+
+Hi {{first_name}}, our December sale is live. Save on the products
+customers rate highest — and shipping is free on orders over $50.
+
+Shop the sale: https://example.com/sale
+
+Featured:
+- Insulated Travel Mug — $19.20 (was $32, 40% off)
+- Wireless Earbuds — $55.30 (was $79, 30% off)
+
+Sale ends Sunday 23:59. Prices as marked; free shipping applies to
+orders over $50 after discounts.
+
+ShopName, 123 Example Street, Example City
+Unsubscribe: https://example.com/unsubscribe
+Email preferences: https://example.com/preferences
